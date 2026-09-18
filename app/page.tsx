@@ -393,7 +393,7 @@ export default function Home() {
           </div>
         </section>
 
-        {/* PROJECTS */}
+                {/* PROJECTS */}
         <section
           id="projects"
           className="section"
@@ -421,14 +421,17 @@ export default function Home() {
                       0{index + 1}
                     </span>
 
-                    <a
-                      href={project.LiveLink}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="project-github"
-                    >
-                      <ExternalIcon />
-                    </a>
+                    {/* GitHub */}
+                    {project.github && (
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="project-github"
+                      >
+                        <ExternalIcon />
+                      </a>
+                    )}
                   </div>
 
                   <h3>{project.title}</h3>
@@ -451,6 +454,7 @@ export default function Home() {
                     )}
                   </div>
 
+                  {/* Live Demo */}
                   {project.LiveLink && (
                     <a
                       href={project.LiveLink}
@@ -479,7 +483,6 @@ export default function Home() {
             </a>
           </div>
         </section>
-
         {/* ACHIEVEMENTS */}
         <section
           id="achievements"
