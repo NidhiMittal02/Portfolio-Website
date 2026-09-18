@@ -1220,6 +1220,39 @@ a {
 
   transition: color 0.2s ease;
 }
+.project-links {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 9px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 7px;
+  color: #7c8493;
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 9px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: 0.2s ease;
+}
+
+.project-link:hover {
+  color: var(--green);
+  border-color: rgba(0, 245, 160, 0.28);
+  background: rgba(0, 245, 160, 0.035);
+  transform: translateY(-1px);
+}
+
+.project-link .arrow-icon {
+  font-size: 11px;
+}
 
 .project-github:hover {
   color: var(--green);

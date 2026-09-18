@@ -422,7 +422,7 @@ export default function Home() {
                     </span>
 
                     <a
-                      href={project.projectLink}
+                      href={project.LiveLink}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="project-github"
@@ -451,14 +451,14 @@ export default function Home() {
                     )}
                   </div>
 
-                  {project.liveLink && (
+                  {project.LiveLink && (
                     <a
-                      href={project.liveLink}
+                      href={project.LiveLink}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="live-demo"
                     >
-                      Live Demo{" "}
+                      Live Demo
                       <ArrowIcon />
                     </a>
                   )}

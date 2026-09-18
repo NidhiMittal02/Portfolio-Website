@@ -66,53 +66,54 @@ export const portfolio = {
       ],
     },
   ],
+projects: [
+  {
+    title: "Project Delta",
+    subtitle: "India–Israel Collaboration",
+    description:
+      "Developed scalable REST APIs for ventilator monitoring and secure patient data management using Node.js and Express.js.",
+    technologies: [
+      "Node.js",
+      "Express.js",
+      "MongoDB Atlas",
+      "JWT",
+    ],
+    LiveLink: "",
+    github: "https://github.com/NidhiMittal02/Israel",
+  },
 
-  projects: [
-    {
-      title: "Project Delta",
-      subtitle: "India–Israel Collaboration",
-      description:
-        "Developed scalable REST APIs for ventilator monitoring and secure patient data management using Node.js and Express.js.",
-      technologies: [
-        "Node.js",
-        "Express.js",
-        "MongoDB Atlas",
-        "JWT",
-      ],
-      projectLink: "https://github.com/NidhiMittal02/Israel",
-    },
+  {
+    title: "AI Data Analyst Agent",
+    subtitle: "AI-Powered Data Analysis",
+    description:
+      "AI-powered data analysis agent that lets users upload datasets, ask natural-language questions, perform Pandas-based analysis, and generate automatic visualizations.",
+    technologies: [
+      "Python",
+      "Flask",
+      "Pandas",
+      "AI/ML",
+      "Data Visualization",
+    ],
+    LiveLink: "https://ai-data-analyst-agent-mocha.vercel.app/",
+    github: "https://github.com/NidhiMittal02/-AI-Data-Analyst-Agent",
+  },
 
-    {
-      title: "Levi SupportBot",
-      subtitle: "AI Customer Support Chatbot",
-      description:
-        "Built an AI-powered customer support chatbot to automate order tracking, returns, and frequently asked queries.",
-      technologies: [
-        "Voiceflow",
-        "Conversational AI",
-        "HTTP API",
-      ],
-      projectLink:
-        "https://github.com/NidhiMittal02/Build-a-Chatbot-with-Voiceflow-Levi-SupportBot",
-      liveLink:
-        "https://creator.voiceflow.com/share/698dcc4c3bb28873a3623413/development",
-    },
-
-    {
-      title: "TOPSIS Web Service",
-      subtitle: "Multi-Criteria Decision Making",
-      description:
-        "Developed a full-stack web application implementing the TOPSIS multi-criteria decision-making algorithm.",
-      technologies: [
-        "Next.js",
-        "Node.js",
-        "Python",
-        "Pandas",
-        "NumPy",
-      ],
-      projectLink: "https://github.com/NidhiMittal02/Topsis",
-    },
-  ],
+  {
+    title: "TOPSIS Web Service",
+    subtitle: "Multi-Criteria Decision Making",
+    description:
+      "Developed a full-stack web application implementing the TOPSIS multi-criteria decision-making algorithm with CSV upload, automated ranking generation, and email-based result delivery.",
+    technologies: [
+      "Next.js",
+      "Node.js",
+      "Python",
+      "Pandas",
+      "NumPy",
+    ],
+    LiveLink: "",
+    github: "https://github.com/NidhiMittal02/Topsis",
+  },
+],
 
   skills: {
     languages: [
