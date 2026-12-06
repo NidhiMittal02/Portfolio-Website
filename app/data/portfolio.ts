@@ -28,11 +28,6 @@ export const portfolio = {
       value: "Finalist",
       label: "India–Israel Hackathon",
     },
-    {
-      value: "1,498,330",
-      label: "LeetCode Rank",
-      link: "https://leetcode.com/u/nidhi627/",
-    },
   ],
 
   experience: [
