@@ -2089,12 +2089,11 @@ a {
   }
 
   .stats-grid {
-    width: 100%;
     grid-template-columns: 1fr;
   }
 
   .stat-card {
-    min-height: 130px;
+    min-height: 140px;
   }
 
   .experience-list {
@@ -2213,3 +2212,12 @@ a {
     font-size: 43px;
   }
 }
+
+.stats-grid {
+    width: 100%;
+    grid-template-columns: 1fr;
+  }
+
+  .stat-card {
+    min-height: 130px;
+  }
